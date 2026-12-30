@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Titik Lensa — Voice of Truth &amp; Visual Record</title>
+  <meta name="description" content="Titik Lensa brings journalistic photography as a voice of truth, a spark for empathy, and an impactful social record for society." />
+
+  <!-- Google Fonts: Editorial Serif & Clean Modern Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Instrument Serif"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+          colors: {
+            journal: {
+              black: '#0a0a0a',
+              card: '#141414',
+              border: '#262626',
+              muted: '#737373',
+              light: '#f5f5f5',
+              accent: '#e11d48' /* Shutter/Recording Dot Red */
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Subtle camera film grain pattern */
+    .film-grain {
+      background-image: radial-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 0);
+      background-size: 24px 24px;
+    }
+  </style>
+</head>
+<body class="bg-journal-black text-journal-light font-sans antialiased selection:bg-journal-accent selection:text-white">
+
+  <!-- ================= NAVIGATION ================= -->
+  <header class="fixed top-0 left-0 w-full z-50 bg-journal-black/90 backdrop-blur-md border-b border-journal-border transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-6 lg:px-12 h-20 flex items-center justify-between">
+      
+      <!-- Brand Logo -->
+      <a href="#hero" class="flex items-center gap-3 group">
+        <span class="w-3 h-3 rounded-full bg-journal-accent group-hover:scale-125 transition-transform duration-300"></span>
+        <span class="text-xl font-bold tracking-widest uppercase font-serif text-white">TITIK LENSA</span>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav class="hidden md:flex items-center gap-8 text-xs font-semibold tracking-widest text-journal-muted uppercase">
+        <a href="#about" class="hover:text-white transition-colors">About</a>
+        <a href="#mission" class="hover:text-white transition-colors">Mission</a>
+        <a href="#services" class="hover:text-white transition-colors">Services</a>
+        <a href="#team" class="hover:text-white transition-colors">Team</a>
+        <a href="#contact" class="hover:text-white transition-colors">Contact</a>
+      </nav>
+
+      <!-- Desktop Header CTA -->
+      <div class="hidden md:flex items-center">
+        <a href="https://wa.me/6281234567890?text=Hello%20Titik%20Lensa,%20I%20would%20like%20to%20consult%20regarding%20a%20documentary%20assignment." 
+           target="_blank"
+           class="px-5 py-2.5 text-xs font-semibold tracking-wider uppercase border border-white/30 text-white hover:bg-white hover:text-black transition-all duration-300">
+          Book Assignment
+        </a>
+      </div>
+
+      <!-- Mobile Hamburger Button -->
+      <button id="mobileMenuBtn" aria-label="Toggle Menu" class="md:hidden text-journal-light p-2 focus:outline-none">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path id="menuIcon" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobileMenu" class="hidden md:hidden bg-journal-black border-b border-journal-border px-6 py-6 space-y-4 text-xs font-semibold tracking-widest uppercase">
+      <a href="#about" class="block text-journal-muted hover:text-white py-1">About</a>
+      <a href="#mission" class="block text-journal-muted hover:text-white py-1">Mission</a>
+      <a href="#services" class="block text-journal-muted hover:text-white py-1">Services</a>
+      <a href="#team" class="block text-journal-muted hover:text-white py-1">Team</a>
+      <a href="#contact" class="block text-journal-muted hover:text-white py-1">Contact</a>
+      <a href="https://wa.me/6281234567890?text=Hello%20Titik%20Lensa,%20I%20would%20like%20to%20consult%20regarding%20a%20documentary%20assignment." 
+         target="_blank"
+         class="inline-block mt-2 w-full text-center py-3 text-xs font-semibold tracking-wider uppercase bg-white text-black">
+        Inquire via WhatsApp
+      </a>
+    </div>
+  </header>
+
+  <!-- ================= HERO SECTION ================= -->
+  <section id="hero" class="relative min-h-screen flex items-center justify-center pt-24 pb-16 px-6 lg:px-12 film-grain">
+    <!-- Ambient Vignette -->
+    <div class="absolute inset-0 bg-gradient-to-t from-journal-black via-transparent to-journal-black/80 pointer-events-none"></div>
+
+    <div class="relative z-10 max-w-5xl mx-auto text-center">
+      <!-- Recording Status Indicator -->
+      <div class="inline-flex items-center gap-2 px-3.5 py-1 mb-8 rounded-full border border-journal-border bg-journal-card/90 text-[11px] tracking-widest uppercase text-journal-muted">
+        <span class="w-2 h-2 rounded-full bg-journal-accent animate-pulse"></span>
+        Independent &bull; Narrative &bull; Humanistic
+      </div>
+
+      <h1 class="font-serif text-4xl sm:text-6xl md:text-7xl lg:text-8xl leading-[1.05] font-normal tracking-tight mb-8">
+        Voice of Truth &amp;<br />
+        <span class="italic font-normal text-white/90">Visual Record</span>
+      </h1>
+
+      <p class="max-w-2xl mx-auto text-sm sm:text-base md:text-lg text-journal-muted font-light leading-relaxed mb-10">
+        We do not merely document occurrences; we bring journalistic photography as an objective medium, a spark for human empathy, and an enduring social archive.
+      </p>
+
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+        <a href="https://wa.me/6281234567890?text=Hello%20Titik%20Lensa,%20I%20would%20like%20to%20consult%20regarding%20an%20editorial%20assignment."
+           target="_blank"
+           class="w-full sm:w-auto px-8 py-4 bg-white text-black text-xs font-semibold tracking-widest uppercase hover:bg-neutral-200 transition duration-300">
+          Consult an Assignment
+        </a>
+        <a href="#about" 
+           class="w-full sm:w-auto px-8 py-4 border border-journal-border text-white text-xs font-semibold tracking-widest uppercase hover:border-white transition duration-300">
+          Discover Our Story
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT & VISION ================= -->
+  <section id="about" class="py-24 px-6 lg:px-12 border-t border-journal-border bg-journal-black">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+        
+        <!-- Left: Philosophy Headline -->
+        <div class="lg:col-span-5">
+          <span class="text-xs font-semibold tracking-widest text-journal-accent uppercase block mb-3">Manifesto &amp; Philosophy</span>
+          <h2 class="font-serif text-3xl sm:text-5xl leading-tight font-normal mb-6">
+            At the Intersection of Awareness &amp; Lens.
+          </h2>
+          <div class="w-16 h-px bg-journal-accent mb-6"></div>
+          <p class="text-xs text-journal-muted uppercase tracking-widest leading-relaxed">
+            Objective Perspective / Uncompromised Ethics
+          </p>
+        </div>
+
+        <!-- Right: Background Story & Vision Statement -->
+        <div class="lg:col-span-7 space-y-8">
+          <div>
+            <h3 class="text-xs uppercase tracking-widest text-journal-muted mb-3">Background &amp; Purpose</h3>
+            <p class="text-journal-light/90 text-base sm:text-lg leading-relaxed font-light">
+              Built upon the axis of awareness (<span class="text-white font-medium italic">Titik</span>), Titik Lensa acts as an objective medium (<span class="text-white font-medium italic">Lensa</span>) in conveying reality. We do not merely document events; we bring journalistic photography as a voice of truth, a spark for empathy, and an impactful social record for society.
+            </p>
+          </div>
+
+          <!-- Vision Block -->
+          <div class="p-8 sm:p-10 bg-journal-card border border-journal-border relative">
+            <span class="absolute top-4 right-4 text-xs font-serif italic text-journal-muted">Our Vision</span>
+            <blockquote class="font-serif text-xl sm:text-2xl italic leading-relaxed text-white">
+              “To become a trusted photojournalist brand that speaks truth, records history, and inspires social change through honest, ethical, and deep visual storytelling.”
+            </blockquote>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= MISSION ================= -->
+  <section id="mission" class="py-24 px-6 lg:px-12 border-t border-journal-border bg-journal-card/40">
+    <div class="max-w-7xl mx-auto">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
+        <div>
+          <span class="text-xs font-semibold tracking-widest text-journal-accent uppercase block mb-2">Our Commitments</span>
+          <h2 class="font-serif text-3xl sm:text-5xl font-normal">Four Pillars of Mission</h2>
+        </div>
+        <p class="text-sm text-journal-muted max-w-md">
+          Unshakable editorial principles applied across every shutter release and every community chronicle we bring to the public sphere.
+        </p>
+      </div>
+
+      <!-- 4 Grid Mission Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        
+        <!-- Mission 1 -->
+        <div class="p-8 bg-journal-black border border-journal-border flex flex-col justify-between hover:border-white/40 transition duration-300">
+          <div>
+            <span class="font-serif text-3xl text-journal-muted block mb-6">01</span>
+            <h3 class="text-lg font-medium text-white mb-3">Conveying Objective Truth</h3>
+            <p class="text-sm text-journal-muted leading-relaxed">
+              Upholding strict visual integrity without distortion or staging, presenting facts exactly as they unfold in the field.
+            </p>
+          </div>
+          <div class="mt-8 pt-4 border-t border-journal-border/50 text-[10px] tracking-widest uppercase text-journal-muted">
+            Factual Integrity
+          </div>
+        </div>
+
+        <!-- Mission 2 -->
+        <div class="p-8 bg-journal-black border border-journal-border flex flex-col justify-between hover:border-white/40 transition duration-300">
+          <div>
+            <span class="font-serif text-3xl text-journal-muted block mb-6">02</span>
+            <h3 class="text-lg font-medium text-white mb-3">Giving Voice to the Unheard</h3>
+            <p class="text-sm text-journal-muted leading-relaxed">
+              Providing respectful visibility to marginalized communities, grassroot narratives, and human realities overlooked by mainstream platforms.
+            </p>
+          </div>
+          <div class="mt-8 pt-4 border-t border-journal-border/50 text-[10px] tracking-widest uppercase text-journal-muted">
+            Human Empathy
+          </div>
+        </div>
+
+        <!-- Mission 3 -->
+        <div class="p-8 bg-journal-black border border-journal-border flex flex-col justify-between hover:border-white/40 transition duration-300">
+          <div>
+            <span class="font-serif text-3xl text-journal-muted block mb-6">03</span>
+            <h3 class="text-lg font-medium text-white mb-3">Recording Historical Relevance</h3>
+            <p class="text-sm text-journal-muted leading-relaxed">
+              Constructing a sustainable visual archive that serves as an authentic point of reference for generations to come.
+            </p>
+          </div>
+          <div class="mt-8 pt-4 border-t border-journal-border/50 text-[10px] tracking-widest uppercase text-journal-muted">
+            Visual Archive
+          </div>
+        </div>
+
+        <!-- Mission 4 -->
+        <div class="p-8 bg-journal-black border border-journal-border flex flex-col justify-between hover:border-white/40 transition duration-300">
+          <div>
+            <span class="font-serif text-3xl text-journal-muted block mb-6">04</span>
+            <h3 class="text-lg font-medium text-white mb-3">Continuously Refining Skills &amp; Ethics</h3>
+            <p class="text-sm text-journal-muted leading-relaxed">
+              Sharpening technical craft in tandem with ethical rigor and adherence to international journalistic standards.
+            </p>
+          </div>
+          <div class="mt-8 pt-4 border-t border-journal-border/50 text-[10px] tracking-widest uppercase text-journal-muted">
+            Editorial Standard
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PRODUCTS & SERVICES ================= -->
+  <section id="services" class="py-24 px-6 lg:px-12 border-t border-journal-border bg-journal-black">
+    <div class="max-w-7xl mx-auto">
+      
+      <div class="text-center max-w-2xl mx-auto mb-16">
+        <span class="text-xs font-semibold tracking-widest text-journal-accent uppercase block mb-2">Assignment &amp; Commission</span>
+        <h2 class="font-serif text-3xl sm:text-5xl font-normal mb-4">Services &amp; Investment</h2>
+        <p class="text-sm text-journal-muted">
+          Curated documentary coverage for news publications, non-governmental organizations, cultural institutions, and independent research.
+        </p>
+      </div>
+
+      <!-- Service Package Showcase -->
+      <div class="max-w-3xl mx-auto bg-journal-card border border-journal-border p-8 sm:p-12 relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-28 h-28 bg-white/5 rounded-bl-full pointer-events-none"></div>
+
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-6 pb-8 border-b border-journal-border">
+          <div>
+            <span class="inline-block px-2.5 py-1 text-[11px] font-semibold tracking-wider uppercase bg-white/10 text-white mb-3">Featured Assignment</span>
+            <h3 class="font-serif text-2xl sm:text-3xl text-white">Documentary &amp; Editorial Project</h3>
+            <p class="text-xs text-journal-muted mt-1">Special journalistic or community field coverage</p>
+          </div>
+          <div class="text-left md:text-right">
+            <span class="text-xs text-journal-muted block">Estimated Investment</span>
+            <span class="font-serif text-2xl sm:text-3xl font-semibold text-white">IDR 1,500,000</span>
+            <span class="text-xs text-journal-muted block">to IDR 3,000,000</span>
+          </div>
+        </div>
+
+        <!-- Scope Breakdown -->
+        <div class="py-8 space-y-4">
+          <h4 class="text-xs uppercase tracking-widest text-journal-light font-semibold mb-4">Scope of Work Includes:</h4>
+          
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm text-journal-muted">
+            <div class="flex items-start gap-3">
+              <span class="text-journal-accent text-base leading-none">&#10003;</span>
+              <span>Half-day dedicated on-location field coverage assignment</span>
+            </div>
+            <div class="flex items-start gap-3">
+              <span class="text-journal-accent text-base leading-none">&#10003;</span>
+              <span>Curated and color-graded high-resolution Photo Story series</span>
+            </div>
+            <div class="flex items-start gap-3">
+              <span class="text-journal-accent text-base leading-none">&#10003;</span>
+              <span>Concise narrative context &amp; standard journalistic captions</span>
+            </div>
+            <div class="flex items-start gap-3">
+              <span class="text-journal-accent text-base leading-none">&#10003;</span>
+              <span>Full editorial release &amp; secure cloud archive delivery</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Action Footer -->
+        <div class="pt-6 border-t border-journal-border flex flex-col sm:flex-row items-center justify-between gap-4">
+          <p class="text-xs text-journal-muted text-center sm:text-left">
+            *Final quote is tailored according to research scope, geographical access, and field complexity.
+          </p>
+          <a href="https://wa.me/6281234567890?text=Hello%20Titik%20Lensa,%20I%20am%20interested%20in%20commissioning%20a%20Documentary%20%26%20Editorial%20Project." 
+             target="_blank"
+             class="w-full sm:w-auto px-6 py-3.5 bg-white text-black text-xs font-bold tracking-wider uppercase hover:bg-neutral-200 transition-colors whitespace-nowrap text-center">
+            Commission Project
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= TEAM / PERSONNEL ================= -->
+  <section id="team" class="py-24 px-6 lg:px-12 border-t border-journal-border bg-journal-card/30">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center max-w-xl mx-auto mb-16">
+        <span class="text-xs font-semibold tracking-widest text-journal-accent uppercase block mb-2">Our Collective</span>
+        <h2 class="font-serif text-3xl sm:text-5xl font-normal mb-4">Personnel Behind the Lens</h2>
+        <p class="text-sm text-journal-muted">
+          Combining visual narrative sensibility with operational discipline in every dispatch.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+        
+        <!-- Team Member 1 -->
+        <div class="bg-journal-black border border-journal-border p-8 sm:p-10 text-center hover:border-white/40 transition duration-300">
+          <div class="w-20 h-20 mx-auto mb-6 rounded-full bg-neutral-900 border border-journal-border flex items-center justify-center">
+            <svg class="w-10 h-10 text-journal-muted" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.2" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z" />
+              <circle cx="12" cy="13" r="3" stroke-width="1.2" />
+            </svg>
+          </div>
+          <h3 class="font-serif text-2xl text-white mb-1">Lead Photographer</h3>
+          <p class="text-xs font-semibold tracking-widest uppercase text-journal-accent mb-4">Visual Storytelling Director</p>
+          <p class="text-sm text-journal-muted leading-relaxed font-light">
+            Leads visual storytelling, guides field perspectives, and ensures narrative depth, authenticity, and ethical adherence across all photographic stories.
+          </p>
+        </div>
+
+        <!-- Team Member 2 -->
+        <div class="bg-journal-black border border-journal-border p-8 sm:p-10 text-center hover:border-white/40 transition duration-300">
+          <div class="w-20 h-20 mx-auto mb-6 rounded-full bg-neutral-900 border border-journal-border flex items-center justify-center">
+            <svg class="w-10 h-10 text-journal-muted" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+            </svg>
+          </div>
+          <h3 class="font-serif text-2xl text-white mb-1">Assistant &amp; Technical Operations</h3>
+          <p class="text-xs font-semibold tracking-widest uppercase text-journal-accent mb-4">Operations &amp; Administration</p>
+          <p class="text-sm text-journal-muted leading-relaxed font-light">
+            Oversees mission logistics, technical equipment maintenance, data asset management, and assignment administration for smooth project execution.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CALL TO ACTION (CTA) ================= -->
+  <section class="py-20 px-6 lg:px-12 border-t border-journal-border bg-journal-black text-center relative">
+    <div class="max-w-3xl mx-auto">
+      <span class="w-3 h-3 rounded-full bg-journal-accent inline-block mb-4"></span>
+      <h2 class="font-serif text-3xl sm:text-5xl mb-6">Have a Story That Demands to Be Heard?</h2>
+      <p class="text-sm sm:text-base text-journal-muted font-light mb-8 max-w-xl mx-auto">
+        Reach out directly to discuss field assignments, investigative photography, or bespoke cultural and social documentation.
+      </p>
+      
+      <!-- Primary WhatsApp CTA Button -->
+      <a href="https://wa.me/6281234567890?text=Hello%20Titik%20Lensa,%20I%20would%20like%20to%20consult%20an%20assignment." 
+         target="_blank"
+         class="inline-flex items-center gap-3 px-8 py-4 bg-journal-accent text-white text-xs font-bold tracking-widest uppercase hover:bg-rose-700 transition duration-300">
+        <!-- WhatsApp Vector Icon -->
+        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+          <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/>
+        </svg>
+        Connect on WhatsApp
+      </a>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER / OPERATIONAL ================= -->
+  <footer id="contact" class="border-t border-journal-border bg-journal-card text-journal-light py-16 px-6 lg:px-12">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+        
+        <!-- Column 1: Brand Info -->
+        <div>
+          <div class="flex items-center gap-2 mb-4">
+            <span class="w-2.5 h-2.5 rounded-full bg-journal-accent"></span>
+            <span class="font-serif text-xl tracking-widest uppercase font-bold text-white">TITIK LENSA</span>
+          </div>
+          <p class="text-xs text-journal-muted leading-relaxed mb-4">
+            Independent photojournalism practice recording truth, inspiring social empathy, and building living historical records.
+          </p>
+          <p class="text-xs text-journal-muted">
+            Axis of Awareness &bull; Lens of Reality
+          </p>
+        </div>
+
+        <!-- Column 2: Operational Hours -->
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-widest text-white mb-4">Operational Hours</h4>
+          <ul class="text-xs space-y-3 text-journal-muted">
+            <li class="flex flex-col">
+              <span class="text-journal-light font-medium">Monday &ndash; Friday:</span>
+              <span>09:00 &ndash; 20:00 WIB</span>
+            </li>
+            <li class="flex flex-col">
+              <span class="text-journal-light font-medium">Saturday &ndash; Sunday:</span>
+              <span>10:00 &ndash; 19:00 WIB</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Quick Navigation -->
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-widest text-white mb-4">Navigation</h4>
+          <ul class="text-xs space-y-2 text-journal-muted">
+            <li><a href="#about" class="hover:text-white transition-colors">About Titik Lensa</a></li>
+            <li><a href="#mission" class="hover:text-white transition-colors">Four Mission Pillars</a></li>
+            <li><a href="#services" class="hover:text-white transition-colors">Documentary Coverage</a></li>
+            <li><a href="#team" class="hover:text-white transition-colors">Personnel Profile</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 4: Correspondence & Inquiries -->
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-widest text-white mb-4">Inquiries</h4>
+          <p class="text-xs text-journal-muted leading-relaxed mb-3">
+            For urgent assignments, media proposals, and editorial consultations:
+          </p>
+          <a href="https://wa.me/6281234567890" target="_blank" class="text-xs text-white hover:text-journal-accent block font-medium transition-colors">
+            +62 812-3456-7890 (WhatsApp)
+          </a>
+          <span class="text-xs text-journal-muted block mt-1">contact@titiklensa.id</span>
+        </div>
+
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="pt-8 border-t border-journal-border/50 flex flex-col sm:flex-row items-center justify-between text-[11px] text-journal-muted gap-4">
+        <p>&copy; <span id="currentYear"></span> Titik Lensa. All Rights Reserved.</p>
+        <p class="tracking-widest uppercase">Ethics &bull; Truth &bull; Visual Record</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= JAVASCRIPT ================= -->
+  <script>
+    // Automatic Current Year
+    document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+    // Mobile Hamburger Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const menuIcon = document.getElementById('menuIcon');
+
+    let isMenuOpen = false;
+
+    mobileMenuBtn.addEventListener('click', () => {
+      isMenuOpen = !isMenuOpen;
+      if (isMenuOpen) {
+        mobileMenu.classList.remove('hidden');
+        menuIcon.setAttribute('d', 'M6 18L18 6M6 6l12 12'); // 'X' Close icon
+      } else {
+        mobileMenu.classList.add('hidden');
+        menuIcon.setAttribute('d', 'M4 6h16M4 12h16M4 18h16'); // Hamburger icon
+      }
+    });
+
+    // Auto-close mobile menu upon clicking links
+    const mobileLinks = mobileMenu.querySelectorAll('a');
+    mobileLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        isMenuOpen = false;
+        menuIcon.setAttribute('d', 'M4 6h16M4 12h16M4 18h16');
+      });
+    });
+  </script>
+</body>
+</html>
